@@ -21,9 +21,9 @@ By the end of this track, you'll be able to:
 | [2](DAY2.md) | Memory and the Stack |
 | [3](DAY3.md) | OS Fundamentals |
 | [4](DAY4.md) | The Toolkit (Ghidra + gdb) |
-| [5](DAY5.md) | Taste: Reverse Engineering |
-| [6](DAY6.md) | Taste: Pwn / Binary Exploitation |
-| [7](DAY7.md) | Synthesis & Discussion |
+| [5](DAY5.md) | Reverse Engineering |
+| [6](DAY6.md) | Pwn / Binary Exploitation |
+| [7](DAY7.md) | Joint Capstone |
 
 Content is released one day at a time.
 

@@ -18,9 +18,9 @@ By the end of this track, you'll be able to:
 | [1](DAY1.md) | How the Web Actually Works |
 | [2](DAY2.md) | Web App Security Basics |
 | [3](DAY3.md) | Cryptography & the XOR Atom |
-| [4](DAY4.md) | Forensics |
+| [4](DAY4.md) | Taste: Forensics |
 | [5](DAY5.md) | Networking & DNS Fundamentals |
-| [6](DAY6.md) | Recon & Enumeration |
+| [6](DAY6.md) | A Peek at Recon & Enumeration |
 | [7](DAY7.md) | Capstone, putting it all together |
 
 Content is released one day at a time.

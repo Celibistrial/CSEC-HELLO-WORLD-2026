@@ -40,14 +40,28 @@ Give your VM at least 2 CPU cores and 4GB RAM. Ghidra wants headroom.
 
 ### On macOS?
 
-This track works with ELF binaries and Linux-specific tools (`strace`, `gdb`). You need a Linux environment, but you don't need to ditch your Mac:
+This track works natively on Mac. The concepts are identical, a few tool names differ:
 
-- **Recommended**: [UTM](https://mac.getutm.app/) (free, Apple Silicon native) or VirtualBox (Intel Macs) with an Ubuntu or Kali VM
-- **Lightweight alternative**: Docker (`docker run -it --cap-add=SYS_PTRACE ubuntu`) gives you a Linux shell without a full VM. You'll miss the GUI for Ghidra, but everything else works
-- **Ghidra** runs natively on macOS (it's Java). Install it on your Mac and analyze binaries built inside the VM
-- **gcc, objdump, readelf**: install inside your VM, not on macOS. macOS produces Mach-O binaries, not ELF, so the exercises won't match
-- **gdb**: doesn't work well on macOS (SIP blocks it). Use it inside your VM. If you ever need a native debugger on Mac, `lldb` is the equivalent
-- **strace**: macOS has `dtruss` (needs `sudo`), but just use `strace` inside your VM
+| Linux tool | macOS equivalent | Install |
+|---|---|---|
+| `gcc` | `clang` (the `gcc` command works too) | `xcode-select --install` |
+| `objdump -d` | `otool -tV` | already installed |
+| `readelf -S` | `otool -l` | already installed |
+| `file`, `strings` | same | already installed |
+| `strace` | `dtruss` (needs `sudo`) | already installed |
+| `gdb` | `lldb` | already installed |
+| pwndbg (gdb plugin) | not needed, `lldb` has built-in equivalents | — |
+
+macOS compiles to **Mach-O** format instead of ELF. The sections have different names (e.g. `__TEXT` instead of `.text`) but the concepts are the same. Each day file has a "macOS?" note where commands differ.
+
+**Ghidra** and **pwntools** install and run natively on macOS.
+
+For Days 5-6, the challenge binaries you're given are Linux (ELF) format. To run them, use Docker:
+```bash
+docker run -it --cap-add=SYS_PTRACE -v $(pwd):/work ubuntu bash
+# inside the container: /work/crackme1, /work/overflow1, etc.
+```
+Ghidra can analyze these ELF binaries on your Mac without Docker.
 
 ## Resources
 

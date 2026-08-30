@@ -51,7 +51,7 @@ Most of this track works natively on your Mac without a VM:
 - **CyberChef**: browser-based, works everywhere
 - **Python 3**: `brew install python3` if not already installed
 
-A VM is optional for this track. If you do want one, [UTM](https://mac.getutm.app/) is free and runs Kali natively on Apple Silicon.
+No VM needed for this track.
 
 ## Resources
 

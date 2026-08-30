@@ -42,7 +42,7 @@ Run `strace` on your hello program from Day 1:
 strace ./hello
 ```
 
-> **macOS?** Use `dtruss` instead: `sudo dtruss ./hello`. Same idea, different name. Or just use `strace` inside your Linux VM.
+> **macOS?** Use `dtruss` instead: `sudo dtruss ./hello`. Same idea, different name.
 
 You'll see every syscall: `execve`, `mmap`, `write`, and more. The `write(1, "Hello from NJACK!\n", 18)` line is your `printf`. It became a `write` syscall to file descriptor 1 (stdout).
 

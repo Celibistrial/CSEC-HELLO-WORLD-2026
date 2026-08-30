@@ -66,7 +66,7 @@ readelf -S hello
 objdump -d hello | head -80
 ```
 
-> **macOS?** These commands work in your Linux VM. If compiling natively on Mac, you'll get a Mach-O binary instead of ELF. Use `otool -l hello` instead of `readelf` and `otool -tV hello` instead of `objdump -d`. The concepts are the same, the format is different.
+> **macOS?** You'll get a Mach-O binary instead of ELF. Use `otool -l hello` instead of `readelf` and `otool -tV hello` instead of `objdump -d`. The sections are named differently (`__TEXT` instead of `.text`) but the concepts are the same.
 
 Find:
 - The **entry point**: which section is it in?

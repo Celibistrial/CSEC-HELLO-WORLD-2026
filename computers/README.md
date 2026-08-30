@@ -38,6 +38,17 @@ Install these **before Day 1**. Some (especially Ghidra) take a while:
 
 Give your VM at least 2 CPU cores and 4GB RAM. Ghidra wants headroom.
 
+### On macOS?
+
+This track works with ELF binaries and Linux-specific tools (`strace`, `gdb`). You need a Linux environment, but you don't need to ditch your Mac:
+
+- **Recommended**: [UTM](https://mac.getutm.app/) (free, Apple Silicon native) or VirtualBox (Intel Macs) with an Ubuntu or Kali VM
+- **Lightweight alternative**: Docker (`docker run -it --cap-add=SYS_PTRACE ubuntu`) gives you a Linux shell without a full VM. You'll miss the GUI for Ghidra, but everything else works
+- **Ghidra** runs natively on macOS (it's Java). Install it on your Mac and analyze binaries built inside the VM
+- **gcc, objdump, readelf**: install inside your VM, not on macOS. macOS produces Mach-O binaries, not ELF, so the exercises won't match
+- **gdb**: doesn't work well on macOS (SIP blocks it). Use it inside your VM. If you ever need a native debugger on Mac, `lldb` is the equivalent
+- **strace**: macOS has `dtruss` (needs `sudo`), but just use `strace` inside your VM
+
 ## Resources
 
 - [Compiler Explorer (godbolt.org)](https://godbolt.org/): instant assembly from C

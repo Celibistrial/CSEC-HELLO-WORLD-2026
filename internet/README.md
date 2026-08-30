@@ -40,6 +40,19 @@ If using Kali, update after first boot:
 sudo apt update && sudo apt full-upgrade -y
 ```
 
+### On macOS?
+
+Most of this track works natively on your Mac without a VM:
+
+- **Wireshark**: download from [wireshark.org](https://www.wireshark.org/download.html) or `brew install --cask wireshark`
+- **Nmap**: `brew install nmap`
+- **curl, dig, ping**: already installed on macOS
+- **Docker**: [Docker Desktop for Mac](https://docs.docker.com/desktop/install/mac-install/) (for running Juice Shop locally)
+- **CyberChef**: browser-based, works everywhere
+- **Python 3**: `brew install python3` if not already installed
+
+A VM is optional for this track. If you do want one, [UTM](https://mac.getutm.app/) is free and runs Kali natively on Apple Silicon.
+
 ## Resources
 
 These are good companions throughout the week:

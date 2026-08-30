@@ -31,7 +31,7 @@ Check the [submission guide](./SUBMISSION-GUIDE.md) for how flags work and the [
 
 ## What you'll need
 
-A Linux environment (Kali, Ubuntu, or WSL2), a browser, and a terminal. Each track's README has the full setup list. Install everything before Day 1 so you're ready to go.
+A Linux environment (Kali, Ubuntu, or WSL2), a browser, and a terminal. On macOS, the Internet track works mostly natively; the Computers track needs a Linux VM (UTM is free on Apple Silicon). Each track's README has the full setup list including macOS alternatives. Install everything before Day 1 so you're ready to go.
 
 ## Questions?
 
